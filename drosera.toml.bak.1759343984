@@ -1,0 +1,28 @@
+ethereum_rpc = "https://ethereum-hoodi-rpc.publicnode.com/"
+drosera_rpc  = "https://relay.hoodi.drosera.io/"
+eth_chain_id = 560048
+
+[traps.transfer_htt]
+path                    = "out/TransferEventTrapHTT.sol/TransferEventTrap.json"
+response_contract       = "0x4925869fc52Ae792A39165F83d78B96F23A8BEE5"
+response_function       = "responseCallback(uint256)"
+cooldown_period_blocks  = 10
+min_number_of_operators = 1
+max_number_of_operators = 1
+block_sample_size       = 1
+private_trap            = true
+whitelist               = ["0xA217e3862fc3c2CF3bbb9e66b938A99fefC664B6"]
+address = "0x6a4A1893750CB80Ea9C326b595eb0fda56B743cc"
+
+
+[traps.hello_world]
+path                    = "out/CadetTrap.sol/CadetTrap.json"
+response_contract       = "0x20305f404C597A6ba482747e06Cc9e54f4277BE6"
+response_function       = "respondWithDiscordName(string)"
+cooldown_period_blocks  = 8
+min_number_of_operators = 1
+max_number_of_operators = 2
+block_sample_size       = 2
+private_trap            = true
+whitelist               = ["0xA217e3862fc3c2CF3bbb9e66b938A99fefC664B6"]
+address                 = "0x8e6236Fd51bEE8862d5373325236324599A0ac50"

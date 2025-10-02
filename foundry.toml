@@ -1,0 +1,8 @@
+[profile.default]
+src = "src"
+out = "out"
+libs = ["lib", "node_modules"]
+remappings = [
+  "forge-std/=node_modules/forge-std/src/",
+  "drosera-contracts/=node_modules/drosera-contracts/src/"
+]
